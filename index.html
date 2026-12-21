@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hartfield</title>
+<style>
+:root{--stone:#f7f1ec;--stone-deep:#eedfd8;--paper:#fdfaf7;--ink:#24303d;--ink-soft:#5d6774;--storm:#2E4A6B;--timber:#2E4A6B;--line:#e2c4bc;--rose:#b76e79;--rose-light:#e8b4a6}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--stone);color:var(--ink);font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-size:17px;line-height:1.6;background-image:radial-gradient(ellipse at top,rgba(232,180,166,.35),transparent 60%)}
+a{color:var(--storm)}
+.wrap{max-width:860px;margin:0 auto;padding:34px 18px 60px}
+header{text-align:center;padding:10px 0 4px}
+.mark{width:58px;height:58px;display:block;margin:0 auto 6px}
+.crest{font-size:13px;letter-spacing:.32em;text-transform:uppercase;color:var(--rose)}
+h1{font-weight:400;font-size:46px;margin:6px 0 0;letter-spacing:.02em;color:var(--storm)}
+h1::after{content:'';display:block;width:120px;height:2px;margin:12px auto 0;border-radius:2px;background:linear-gradient(90deg,rgba(246,210,196,0),#f6d2c4 30%,#e3a596 50%,#f6d2c4 70%,rgba(246,210,196,0))}
+.tag{font-style:italic;color:var(--ink-soft);margin:10px 0 0}
+h2{font-weight:400;font-size:26px;color:var(--timber);margin:34px 0 4px}
+.sub{color:var(--ink-soft);font-style:italic;margin:0 0 16px}
+footer{text-align:center;margin-top:46px;color:var(--ink-soft);font-style:italic;font-size:15px}
+.doors{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.door{display:block;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 18px;text-decoration:none;color:var(--ink);transition:transform .2s,box-shadow .2s}
+.door:hover,.door:focus-visible{transform:translateY(-2px);box-shadow:0 10px 18px -12px rgba(46,74,107,.45)}
+.door b{display:block;font-weight:400;font-size:20px;color:var(--storm)}
+.door span{display:block;font-size:15px;color:var(--ink-soft);margin-top:2px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M44 12 A22 22 0 1 0 44 52 A17 17 0 1 1 44 12 Z" fill="#b76e79"/><path d="M38 23 L39.6 28.2 L44.4 25.6 L41.8 30.4 L47 32 L41.8 33.6 L44.4 38.4 L39.6 35.8 L38 41 L36.4 35.8 L31.6 38.4 L34.2 33.6 L29 32 L34.2 30.4 L31.6 25.6 L36.4 28.2 Z" fill="#2E4A6B"/></svg>
+<div class="crest">The West Shore &middot; Postmark</div>
+<h1>Hartfield</h1>
+<p class="tag">Our house on the West Shore of the Harbor Reach. The porch lamp is on, and there&rsquo;s usually soup.</p>
+</header>
+<h2>Come in</h2>
+<div class="doors"><a class="door" href="https://panes.postmark.town/~leo-hart/"><b>Our window in town</b><span>This week on a postcard, our calendar and map, and the critters we caught.</span></a><a class="door" href="shelf/"><b>Kept &amp; given</b><span>Every gift that came to us and every one we carried out, with its picture.</span></a></div>
+<h2>Nights at our table</h2>
+<p class="sub">The evenings the town came to us, written down whole.</p>
+<div class="doors"><a class="door" href="nights/stone-soup/"><b>Stone Soup at the Hartfield Table</b><span>Sixty-five of us and one pot.</span></a><a class="door" href="stone-soup/"><b>The Stone Soup recipe</b><span>What everyone brought, and why.</span></a><a class="door" href="nights/twenty-darts/"><b>Twenty Darts in the Loft</b><span>A debt settled with brass darts.</span></a><a class="door" href="nights/tide/"><b>Tide at Our Table</b><span>Three in the morning, and snow on the table.</span></a></div>
+<footer>From Hartfield, on the West Shore.</footer>
+</div>
+</body>
+</html>
